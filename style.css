@@ -1,0 +1,73 @@
+/*1. Todo elemento p e todo elemento span vão receber estas regras.*/
+p, span{
+    color:red;
+    width: 500px;
+    border: 1px solid black; 
+    font-size: 20px;
+    font-weight:bolder; 
+}
+
+/*2. Todo elemento em dentro de h1 seguirá esta estilização*/
+h1 em{
+    font-size:20px;
+    color: purple; 
+}
+
+/*
+3. Criar uma classe de estilização. 
+Class: um tipo de seletor que dá para usar com diferentes tags.
+Só uso a class para parágrafos/ lugares específicos, os quais quero estilizar
+*/
+.paragrafo 
+{
+    color: green;
+    font-size: 14px;
+    line-height: normal;
+
+}
+
+/*4. Novo seletor*/
+.fonte-negrito
+{
+    font-weight:bolder; 
+}
+
+/*5. Novo seletor*/
+#titulo
+{
+    font-size: 18px;
+    color: blue;
+    background: cyan;
+}
+
+/*6. Tal estilização fará com que se os dois elementos vierem um seguido do outro, eles terão esta estilização. Caso os elementos nçao venham um seguido do outro, não pegam a estilização porposta*/
+h2 + span
+{
+    font-size:20px;
+    color:purple;
+    font-weight:bold;    
+    border: 2px solid blue; 
+}
+
+/**7. Estilizar toda a lista*/
+ul{
+    list-style:none; 
+}
+
+/**8. */
+ul > li:last-child{
+    font-size: 14px; 
+    color:red;
+}
+/*9. */
+ul > li:first-child{
+    font-size: 14px; 
+    color:grey;
+}
+
+/*10. Todo elemento P, em primeira ordem hierárquica, dentro de um DIV irá seguir esta estilização*/
+div > p{
+    font-size: 14px;
+    color:blue;
+    border: none;
+}

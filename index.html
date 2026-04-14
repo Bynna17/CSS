@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!--Documento externo para estilização, pegando documento de estilização dentro da mesma página-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--1. Isso é para sinalizar quetodo parágrafo ficará vermelho. Isso se dá, pois usamos o seletor p{} com a propriedade color dentro-->
+
+   <!--
+    <style>
+        p{
+            color: red;
+        }   
+    </style>
+    -->
+
+    <p>Hello, divos!</p>
+
+     <!--2. A propriedade dentro do próprio parágrafo, sem utilizar um seletor, terá uma priordade maior do que quando eu coloco um seletor geral p/ parágrafos.-->
+    <p style="color: blue; font-size: 30px;font-style: italic" >Hello, divos da Bynna!</p>
+    <p class="paragrafo">This is a text for class selector in css</p>
+    <!--Para usar duas classes na mesma tag, dá o espaço entre os nomes das classes-->
+    <span class="paragrafo fonte-negrito">This is a spam element with calss selector in css</spanb>
+    <!--Dentro da tag não pode ter mais de um ID-->
+    <h1 Id="titulo">TÍTULO</h1>
+    <!--QUando temos um EM dentro de H1-->
+    <h1><em>OIEEEE</em></h1>
+    <!--Utilização de uma estilização para um elemento seguindo de outro-->
+     <h2>PEDROO</h2>
+     <span>AFFS!</span>
+    <!--Elemento UL-->
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+    <!--Elemento Div-->
+    <div>
+        <p>SABYNNA 123</p>
+    </div>
+    
+    
+</body>
+</html>
